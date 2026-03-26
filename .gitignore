@@ -1,0 +1,39 @@
+*
+!*/
+
+# track this file or dic
+!.gitignore
+!readme.md
+
+!doc/**
+!others/**
+!software/**
+
+# vivado
+!IVF_ExRabitQ.xpr
+
+## bits
+!IVF_ExRabitQ.runs/bits/**
+!IVF_ExRabitQ.runs/mcs/**
+!IVF_ExRabitQ.runs/impl_1/*.bit
+!IVF_ExRabitQ.runs/impl_1/*.bin
+!IVF_ExRabitQ.runs/impl_1/*.ltx
+
+## srcs
+!IVF_ExRabitQ.srcs/constrs_1/**
+!IVF_ExRabitQ.srcs/sources_1/ip/*/*.xci
+!IVF_ExRabitQ.srcs/sources_1/ip/*/*.coe
+!IVF_ExRabitQ.srcs/sources_1/new/**
+!IVF_ExRabitQ.srcs/sources_1/bd/**
+
+## sims
+# !IVF_ExRabitQ.sim/sim_1/behav/modelsim/*.do
+# !IVF_ExRabitQ.sim/sim_1/behav/modelsim/*.wlf
+
+!IP_core/*/*.xci
+!IP_core/*/ip/*/*.xci
+!IP_core/*/*.bd
+!IP_core/*/*.bda
+!IP_core/*/hdl/*.v
+!Source_file/**
+!Block_design/**

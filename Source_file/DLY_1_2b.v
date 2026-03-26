@@ -1,0 +1,55 @@
+`timescale 1ns / 1ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company: 
+// Engineer: 
+// 
+// Create Date:    19:37:02 04/24/2010 
+// Design Name: 
+// Module Name:    DLY_1_2b 
+// Project Name: 
+// Target Devices: 
+// Tool versions: 
+// Description: 
+//
+// Dependencies: 
+//
+// Revision: 
+// Revision 0.01 - File Created
+// Additional Comments: 
+//
+//////////////////////////////////////////////////////////////////////////////////
+module DLY_1_2b(
+    clk_i,
+	ce_i,
+	 
+	in_i,
+	 
+	out_o
+    );
+
+    input  clk_i;
+	input  ce_i;
+	 
+	input  [1:0] in_i;
+	 
+	output [1:0] out_o;
+
+   FDE #(
+      .INIT(1'b0) // Initial value of register (1'b0 or 1'b1)
+   ) in_reg_1_inst (
+      .Q(out_o[1]),      // Data output
+      .C(clk_i),      // Clock input
+      .CE(ce_i),    // Clock enable input
+      .D(in_i[1])       // Data input
+   );
+   FDE #(
+      .INIT(1'b0) // Initial value of register (1'b0 or 1'b1)
+   ) in_reg_0_inst (
+      .Q(out_o[0]),      // Data output
+      .C(clk_i),      // Clock input
+      .CE(ce_i),    // Clock enable input
+      .D(in_i[0])       // Data input
+   );		
+
+endmodule
+

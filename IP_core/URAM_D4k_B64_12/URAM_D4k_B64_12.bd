@@ -1,0 +1,209 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x1945AD8555580BA",
+      "device": "xcv80-lsva4737-2MHP-e-S",
+      "name": "URAM_D4k_B64_12",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2025.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "emb_mem_gen_0": ""
+    },
+    "interface_ports": {
+      "BRAM_PORTA_0": {
+        "mode": "Slave",
+        "vlnv_bus_definition": "xilinx.com:interface:bram:1.0",
+        "vlnv": "xilinx.com:interface:bram_rtl:1.0",
+        "parameters": {
+          "MASTER_TYPE": {
+            "value": "BRAM_CTRL"
+          },
+          "MEM_ECC": {
+            "value": "NONE",
+            "value_src": "default"
+          },
+          "MEM_SIZE": {
+            "value": "8192",
+            "value_src": "default"
+          },
+          "MEM_WIDTH": {
+            "value": "32",
+            "value_src": "default"
+          },
+          "READ_LATENCY": {
+            "value": "1",
+            "value_src": "default"
+          }
+        },
+        "port_maps": {
+          "ADDR": {
+            "physical_name": "BRAM_PORTA_0_addr",
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "CLK": {
+            "physical_name": "BRAM_PORTA_0_clk",
+            "direction": "I"
+          },
+          "DIN": {
+            "physical_name": "BRAM_PORTA_0_din",
+            "direction": "I",
+            "left": "63",
+            "right": "0"
+          },
+          "DOUT": {
+            "physical_name": "BRAM_PORTA_0_dout",
+            "direction": "O",
+            "left": "63",
+            "right": "0"
+          },
+          "EN": {
+            "physical_name": "BRAM_PORTA_0_en",
+            "direction": "I"
+          },
+          "RST": {
+            "physical_name": "BRAM_PORTA_0_rst",
+            "direction": "I"
+          },
+          "WE": {
+            "physical_name": "BRAM_PORTA_0_we",
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          }
+        }
+      },
+      "BRAM_PORTB_0": {
+        "mode": "Slave",
+        "vlnv_bus_definition": "xilinx.com:interface:bram:1.0",
+        "vlnv": "xilinx.com:interface:bram_rtl:1.0",
+        "parameters": {
+          "MASTER_TYPE": {
+            "value": "BRAM_CTRL"
+          },
+          "MEM_ECC": {
+            "value": "NONE",
+            "value_src": "default"
+          },
+          "MEM_SIZE": {
+            "value": "8192",
+            "value_src": "default"
+          },
+          "MEM_WIDTH": {
+            "value": "32",
+            "value_src": "default"
+          },
+          "READ_LATENCY": {
+            "value": "1",
+            "value_src": "default"
+          }
+        },
+        "port_maps": {
+          "ADDR": {
+            "physical_name": "BRAM_PORTB_0_addr",
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "CLK": {
+            "physical_name": "BRAM_PORTB_0_clk",
+            "direction": "I"
+          },
+          "DIN": {
+            "physical_name": "BRAM_PORTB_0_din",
+            "direction": "I",
+            "left": "63",
+            "right": "0"
+          },
+          "DOUT": {
+            "physical_name": "BRAM_PORTB_0_dout",
+            "direction": "O",
+            "left": "63",
+            "right": "0"
+          },
+          "EN": {
+            "physical_name": "BRAM_PORTB_0_en",
+            "direction": "I"
+          },
+          "RST": {
+            "physical_name": "BRAM_PORTB_0_rst",
+            "direction": "I"
+          },
+          "WE": {
+            "physical_name": "BRAM_PORTB_0_we",
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          }
+        }
+      }
+    },
+    "ports": {
+      "regcea_0": {
+        "direction": "I"
+      },
+      "regceb_0": {
+        "direction": "I"
+      }
+    },
+    "components": {
+      "emb_mem_gen_0": {
+        "vlnv": "xilinx.com:ip:emb_mem_gen:1.0",
+        "ip_revision": "11",
+        "xci_name": "URAM_D4k_B64_12_emb_mem_gen_0_0",
+        "xci_path": "ip\\URAM_D4k_B64_12_emb_mem_gen_0_0\\URAM_D4k_B64_12_emb_mem_gen_0_0.xci",
+        "inst_hier_path": "emb_mem_gen_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "MEMORY_DEPTH": {
+            "value": "4096"
+          },
+          "MEMORY_PRIMITIVE": {
+            "value": "URAM"
+          },
+          "MEMORY_TYPE": {
+            "value": "True_Dual_Port_RAM"
+          },
+          "USE_MEMORY_BLOCK": {
+            "value": "Stand_Alone"
+          },
+          "WRITE_DATA_WIDTH_A": {
+            "value": "64"
+          }
+        }
+      }
+    },
+    "interface_nets": {
+      "BRAM_PORTA_0_1": {
+        "interface_ports": [
+          "BRAM_PORTA_0",
+          "emb_mem_gen_0/BRAM_PORTA"
+        ]
+      },
+      "BRAM_PORTB_0_1": {
+        "interface_ports": [
+          "BRAM_PORTB_0",
+          "emb_mem_gen_0/BRAM_PORTB"
+        ]
+      }
+    },
+    "nets": {
+      "regcea_0_1": {
+        "ports": [
+          "regcea_0",
+          "emb_mem_gen_0/regcea"
+        ]
+      },
+      "regceb_0_1": {
+        "ports": [
+          "regceb_0",
+          "emb_mem_gen_0/regceb"
+        ]
+      }
+    }
+  }
+}
